@@ -1,0 +1,91 @@
+@use '@angular/material' as mat;
+
+html {
+  height: 100%;
+  scroll-behavior: smooth;
+  @include mat.theme((
+    color: (
+      primary: mat.$azure-palette,
+      tertiary: mat.$blue-palette,
+    ),
+    typography: Roboto,
+    density: 0,
+  ));
+}
+
+:root {
+  --bg-void: #070b14;
+  --bg-base: #0b1120;
+  --bg-elevated: #151d30;
+  --accent-blue: #3b82f6;
+  --accent-blue-light: #60a5fa;
+  --accent-purple: #8b5cf6;
+  --text-secondary: #94a3b8;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --transition-base: 0.35s ease;
+}
+
+body {
+  color-scheme: light;
+  background-color: var(--bg-base);
+  color: #f8fafc;
+  font-family: 'Inter', 'Roboto', sans-serif;
+  margin: 0;
+  height: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Sora', 'Roboto', sans-serif;
+}
+
+::selection {
+  background: var(--accent-blue);
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-void);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--accent-blue), var(--accent-purple));
+  border-radius: 10px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple)) !important;
+  border: none !important;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: var(--transition-base);
+}
+
+.btn-primary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(59, 130, 246, 0.35);
+}
+
+.btn-outline-light {
+  border-radius: 50px;
+  font-weight: 600;
+  transition: var(--transition-base);
+}
+
+.btn-outline-light:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(255, 255, 255, 0.15);
+}
+
+.section-eyebrow {
+  display: inline-block;
+  color: var(--accent-blue-light);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
